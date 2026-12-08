@@ -92,4 +92,4 @@ Après 15 ans en développement commercial et gestion de comptes (IT, banque, as
 
 ## 📫 Me contacter
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/fatima-zahra-frindou)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/fatima-zahra-f-data)
