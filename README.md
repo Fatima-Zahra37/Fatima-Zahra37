@@ -1,11 +1,11 @@
-# 👋 Bonjour, je suis Fatima-Zahra FRINDOU
+# 👋 Bonjour, je suis Fatima-Zahra 
 
 ### 📊 Data Analyst — Python · SQL · Power BI
 
 **15 ans côté business, maintenant côté données.**
 Après 15 ans en développement commercial et gestion de comptes (IT, banque, assurance, santé), je transforme les données en décisions concrètes. Je sais quelles questions se posent les équipes métier, parce que je les ai posées moi-même.
 
-📍 Tours · 🎯 En recherche d'un poste de Data Analyst · 🗓️ Disponible en janvier 2027
+📍 Tours
 
 ---
 
