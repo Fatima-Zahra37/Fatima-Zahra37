@@ -58,7 +58,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 <tr>
 <td width="50%" valign="top">
 <h4>🛒 Vente en ligne B2B, Royaume-Uni 2010-2011</h4>
-<b>Question métier :</b> qui sont les clients qui font le chiffre d'affaires ?<br><br>
+<b>Question métier :</b> quels clients génèrent le plus de chiffre d'affaires ?<br><br>
 <b>Résultat clé :</b> 29 % des clients pèsent 77 % du chiffre d'affaires des clients identifiés.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/BigQuery-1B2A41?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
 <a href="https://github.com/Fatima-Zahra37/Projet-vente-en-ligne_kaggle"><img src="assets/vignettes/vente-b2b.png" alt="Tableau de bord vente en ligne B2B" width="100%"></a><br><br>
