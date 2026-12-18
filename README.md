@@ -10,7 +10,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 📍 Tours
 
 ### 🗂️ Projets portfolio
-<img src="assets/separateur-bleu.svg" alt="" width="100%" height="6">
+<img src="assets/separateur-cuivre.svg" alt="" width="100%" height="6">
 
 <table>
 <tr>
@@ -69,7 +69,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 </table>
 
 ### 🛠️ Compétences
-<img src="assets/separateur-bleu.svg" alt="" width="100%" height="6">
+<img src="assets/separateur-cuivre.svg" alt="" width="100%" height="6">
 
 **Préparer et analyser les données**
 ![Python](https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-1B2A41?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1B2A41?style=flat&logo=scikitlearn&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1B2A41?style=flat&logo=mysql&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-1B2A41?style=flat&logo=googlebigquery&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-1B2A41?style=flat&logo=duckdb&logoColor=white)
@@ -81,7 +81,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 ![Git](https://img.shields.io/badge/Git-5B6B7F?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-5B6B7F?style=flat&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-5B6B7F?style=flat&logo=visualstudiocode&logoColor=white)
 
 ### 🎓 Certifications Anthropic (décembre 2026)
-<img src="assets/separateur-bleu.svg" alt="" width="100%" height="6">
+<img src="assets/separateur-cuivre.svg" alt="" width="100%" height="6">
 
 ![Claude 101](https://img.shields.io/badge/Claude_101-C8794A?style=flat&logo=anthropic&logoColor=white) ![AI Fluency](https://img.shields.io/badge/AI_Fluency-C8794A?style=flat&logo=anthropic&logoColor=white) ![Claude Code 101](https://img.shields.io/badge/Claude_Code_101-C8794A?style=flat&logo=anthropic&logoColor=white) ![Introduction au MCP](https://img.shields.io/badge/Introduction_au_MCP-C8794A?style=flat&logo=anthropic&logoColor=white)
 
