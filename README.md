@@ -83,7 +83,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 ### 🎓 Certifications Anthropic (décembre 2026)
 <img src="assets/separateur-cuivre.svg" alt="" width="100%" height="6">
 
-![Claude 101](https://img.shields.io/badge/Claude_101-C8794A?style=flat&logo=anthropic&logoColor=white) ![AI Fluency](https://img.shields.io/badge/AI_Fluency-C8794A?style=flat&logo=anthropic&logoColor=white) ![Claude Code 101](https://img.shields.io/badge/Claude_Code_101-C8794A?style=flat&logo=anthropic&logoColor=white) ![Introduction au MCP](https://img.shields.io/badge/Introduction_au_MCP-C8794A?style=flat&logo=anthropic&logoColor=white)
+![Claude 101](https://img.shields.io/badge/Claude_101-C8794A?style=flat&logo=anthropic&logoColor=white) ![AI Fluency](https://img.shields.io/badge/AI_Fluency-C8794A?style=flat&logo=anthropic&logoColor=white) ![Claude Code 101](https://img.shields.io/badge/Claude_Code_101-C8794A?style=flat&logo=anthropic&logoColor=white) ![Introduction to MCP](https://img.shields.io/badge/Introduction_to_MCP-C8794A?style=flat&logo=anthropic&logoColor=white)
 
 <br>
 
