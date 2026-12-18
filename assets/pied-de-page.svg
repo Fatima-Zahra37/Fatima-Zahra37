@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-label="Me contacter sur LinkedIn">
+  <path d="M0 50 C 300 10, 600 90, 900 40 S 1200 30, 1200 30 L1200 120 L0 120 Z" fill="#1B2A41"/>
+  <path d="M0 68 C 300 32, 650 104, 1200 52" fill="none" stroke="#C8794A" stroke-width="4"/>
+  <path d="M0 84 C 350 54, 700 118, 1200 72" fill="none" stroke="#2A7F8F" stroke-width="3" opacity="0.6"/>
+  <text x="600" y="106" text-anchor="middle" fill="#F4EFE6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Me contacter sur LinkedIn  →</text>
+</svg>
