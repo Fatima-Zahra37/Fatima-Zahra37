@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Fatima-Zahra F. · Data Analyst · Python, SQL, Power BI">
+  <rect width="1200" height="280" rx="14" fill="#1B2A41"/>
+  <!-- fine ligne d'accent -->
+  <rect x="64" y="196" width="72" height="4" rx="2" fill="#C8794A"/>
+  <!-- textes -->
+  <text x="64" y="112" fill="#F4EFE6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="600">Fatima-Zahra F.</text>
+  <text x="64" y="160" fill="#7FC4C9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="500">Data Analyst · Python · SQL · Power BI</text>
+  <text x="64" y="236" fill="#C9D1DB" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19">15 ans de relation client B2B en banque, assurance et santé</text>
+  <!-- motif graphique discret : barres + courbe -->
+  <g opacity="0.95">
+    <rect x="860" y="150" width="34" height="70" rx="4" fill="#2A7F8F" opacity="0.55"/>
+    <rect x="908" y="120" width="34" height="100" rx="4" fill="#2A7F8F" opacity="0.7"/>
+    <rect x="956" y="135" width="34" height="85" rx="4" fill="#2A7F8F" opacity="0.6"/>
+    <rect x="1004" y="90" width="34" height="130" rx="4" fill="#2A7F8F" opacity="0.85"/>
+    <rect x="1052" y="70" width="34" height="150" rx="4" fill="#2A7F8F"/>
+    <polyline points="877,128 925,98 973,112 1021,68 1069,46" fill="none" stroke="#C8794A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1069" cy="46" r="6" fill="#C8794A"/>
+    <line x1="850" y1="222" x2="1100" y2="222" stroke="#5B6B7F" stroke-width="2"/>
+  </g>
+</svg>
