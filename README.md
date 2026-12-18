@@ -42,7 +42,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Fatima-Zahra37/analyse-accidents-route-france-2024"><img src="assets/vignettes/accidents.png" alt="Tableau de bord accidents de la route" width="100%"></a>
-<h4>🚗 Accidents de la route en France 2024</h4>
+<h4>🚗 Accidents de la route 2024</h4>
 <b>Question métier :</b> où, quand et sur qui concentrer les actions de prévention ?<br><br>
 <b>Résultat clé :</b> les routes départementales regroupent 54 % des victimes graves.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL_(DuckDB)-1B2A41?style=flat&logo=duckdb&logoColor=white" alt="SQL (DuckDB)"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
