@@ -24,7 +24,7 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 </td>
 <td width="50%" valign="top">
 <h4>👗 E-commerce TheLook, projet de certification</h4>
-<b>Question métier :</b> la croissance est-elle rentable, et sur quoi repose-t-elle ?<br><br>
+<b>Question métier :</b> la hausse du chiffre d'affaires 2023-2024 est-elle rentable, et d'où vient-elle ?<br><br>
 <b>Résultat clé :</b> +101 % de chiffre d'affaires entre 2023 et 2024, porté par le nombre de commandes.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/BigQuery-1B2A41?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
 <a href="https://github.com/Fatima-Zahra37/projet-ecommerce-data"><img src="assets/vignettes/thelook.png" alt="Tableau de bord TheLook" width="100%"></a><br><br>
