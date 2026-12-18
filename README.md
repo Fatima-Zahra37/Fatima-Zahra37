@@ -31,6 +31,9 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 <a href="https://github.com/Fatima-Zahra37/projet-ecommerce-data">Voir le projet →</a>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <h4>💊 Dépenses de médicaments 2024-2025</h4>
@@ -49,6 +52,9 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 <a href="https://github.com/Fatima-Zahra37/analyse-accidents-route-france-2024">Voir le projet →</a>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <h4>🛒 Vente en ligne B2B, Royaume-Uni 2010-2011</h4>
