@@ -15,47 +15,47 @@ Après 15 ans en relation client B2B et gestion de comptes (ESN, banque, assuran
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Fatima-Zahra37/Projet-depart-clients-banque"><img src="assets/vignettes/banque.png" alt="Tableau de bord Power BI, départs clients" width="100%"></a>
 <h4>🏦 Départs clients (churn) cartes de crédit</h4>
 <b>Question métier :</b> quels clients risquent de résilier leur carte, et quels signaux surveiller pour agir à temps ?<br><br>
 <b>Résultat clé :</b> 1 900 clients (19 % du portefeuille) concentrent 64 % des départs.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL_(DuckDB)-1B2A41?style=flat&logo=duckdb&logoColor=white" alt="SQL (DuckDB)"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
+<a href="https://github.com/Fatima-Zahra37/Projet-depart-clients-banque"><img src="assets/vignettes/banque.png" alt="Tableau de bord Power BI, départs clients" width="100%"></a><br><br>
 <a href="https://github.com/Fatima-Zahra37/Projet-depart-clients-banque">Voir le projet →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Fatima-Zahra37/projet-ecommerce-data"><img src="assets/vignettes/thelook.png" alt="Tableau de bord TheLook" width="100%"></a>
 <h4>👗 E-commerce TheLook, projet de certification</h4>
 <b>Question métier :</b> la croissance est-elle rentable, et sur quoi repose-t-elle ?<br><br>
-<b>Résultat clé :</b> +101 % de chiffre d'affaires entre 2023 et 2024, porté par le nombre de commandes et non par le panier moyen.<br><br>
+<b>Résultat clé :</b> +101 % de chiffre d'affaires entre 2023 et 2024, porté par le nombre de commandes.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/BigQuery-1B2A41?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
+<a href="https://github.com/Fatima-Zahra37/projet-ecommerce-data"><img src="assets/vignettes/thelook.png" alt="Tableau de bord TheLook" width="100%"></a><br><br>
 <a href="https://github.com/Fatima-Zahra37/projet-ecommerce-data">Voir le projet →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Fatima-Zahra37/open-medic-depenses-medicaments"><img src="assets/vignettes/open-medic.png" alt="Tableau de bord dépenses de médicaments" width="100%"></a>
 <h4>💊 Dépenses de médicaments 2024-2025</h4>
-<b>Question métier :</b> pourquoi les dépenses augmentent-elles alors que l'on consomme moins de boîtes ?<br><br>
+<b>Question métier :</b> pourquoi les dépenses montent-elles alors qu'on consomme moins de boîtes ?<br><br>
 <b>Résultat clé :</b> 10 molécules portent 83 % de la hausse (+1,4 Md€).<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL_(DuckDB)-1B2A41?style=flat&logo=duckdb&logoColor=white" alt="SQL (DuckDB)"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
+<a href="https://github.com/Fatima-Zahra37/open-medic-depenses-medicaments"><img src="assets/vignettes/open-medic.png" alt="Tableau de bord dépenses de médicaments" width="100%"></a><br><br>
 <a href="https://github.com/Fatima-Zahra37/open-medic-depenses-medicaments">Voir le projet →</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Fatima-Zahra37/analyse-accidents-route-france-2024"><img src="assets/vignettes/accidents.png" alt="Tableau de bord accidents de la route" width="100%"></a>
 <h4>🚗 Accidents de la route 2024</h4>
 <b>Question métier :</b> où, quand et sur qui concentrer les actions de prévention ?<br><br>
 <b>Résultat clé :</b> les routes départementales regroupent 54 % des victimes graves.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL_(DuckDB)-1B2A41?style=flat&logo=duckdb&logoColor=white" alt="SQL (DuckDB)"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
+<a href="https://github.com/Fatima-Zahra37/analyse-accidents-route-france-2024"><img src="assets/vignettes/accidents.png" alt="Tableau de bord accidents de la route" width="100%"></a><br><br>
 <a href="https://github.com/Fatima-Zahra37/analyse-accidents-route-france-2024">Voir le projet →</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Fatima-Zahra37/Projet-vente-en-ligne_kaggle"><img src="assets/vignettes/vente-b2b.png" alt="Tableau de bord vente en ligne B2B" width="100%"></a>
 <h4>🛒 Vente en ligne B2B, Royaume-Uni 2010-2011</h4>
 <b>Question métier :</b> qui sont les clients qui font le chiffre d'affaires ?<br><br>
 <b>Résultat clé :</b> 29 % des clients pèsent 77 % du chiffre d'affaires des clients identifiés.<br><br>
 <img src="https://img.shields.io/badge/Python-1B2A41?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/BigQuery-1B2A41?style=flat&logo=googlebigquery&logoColor=white" alt="BigQuery"> <img src="https://img.shields.io/badge/Power_BI-2A7F8F?style=flat&logo=powerbi&logoColor=white" alt="Power BI"><br><br>
+<a href="https://github.com/Fatima-Zahra37/Projet-vente-en-ligne_kaggle"><img src="assets/vignettes/vente-b2b.png" alt="Tableau de bord vente en ligne B2B" width="100%"></a><br><br>
 <a href="https://github.com/Fatima-Zahra37/Projet-vente-en-ligne_kaggle">Voir le projet →</a>
 </td>
 <td width="50%" valign="top"></td>
